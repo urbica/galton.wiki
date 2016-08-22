@@ -42,5 +42,5 @@ https://github.com/urbica/galton
 
 ```shell
 npm i -g galton@1.3.2
-galton moscow_russia.osm.pbf
+galton moscow_russia.osrm
 ```
