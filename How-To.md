@@ -41,6 +41,6 @@ Now you ready to setup Galton
 https://github.com/urbica/galton
 
 ```shell
-npm i -g galton@1.3.2
+npm i -g galton@1.3.3
 galton moscow_russia.osrm
 ```
