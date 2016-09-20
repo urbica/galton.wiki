@@ -2,9 +2,9 @@ First, you need to build OSRM to process OSM extract into OSRM format
 https://github.com/Project-OSRM/osrm-backend/wiki/Building-OSRM
 
 ```shell
-wget https://github.com/Project-OSRM/osrm-backend/archive/v5.3.2.tar.gz
-tar -xvzf v5.3.2.tar.gz
-cd osrm-backend-5.3.2
+wget https://github.com/Project-OSRM/osrm-backend/archive/v5.3.3.tar.gz
+tar -xvzf v5.3.3.tar.gz
+cd osrm-backend-5.3.3
 mkdir -p build
 cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release
@@ -41,6 +41,6 @@ Now you ready to setup Galton
 https://github.com/urbica/galton
 
 ```shell
-npm i -g galton@1.3.3
+npm i -g galton@1.3.4
 galton moscow_russia.osrm
 ```
